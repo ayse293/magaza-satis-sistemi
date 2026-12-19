@@ -1,11 +1,7 @@
-// Ogrenci Bilgileri:
-// Ad: Ayse
-// Soyad: Duran
-// Ogrenci No: B251204023
-// Odev No: Programlamaya Giris - Magaza Satis Kayit Programi
-// Program Aciklamasi: Bu program en fazla 200 adet satis kaydini bellekte tutarak yeni satis ekleme,
-// tum satislari listeleme, urun adina gore arama, satis bilgisi guncelleme ve pointer aritmetigi
-// kullanarak gunluk satis raporu (toplam adet ve toplam ciro) alma islemlerini gerceklestirir.
+// Proje: Magaza Satis Kayit Sistemi (C++)
+// Yazar: Ayse Duran
+// Aciklama: En fazla 200 satis kaydini bellekte tutan; ekleme, listeleme,
+// arama, guncelleme ve pointer aritmetigi ile gunluk rapor sunan konsol uygulamasi.
 
 #include <iostream>
 #include <string>
